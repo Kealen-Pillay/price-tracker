@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:14:16+00:00",
+ "updated": "2026-12-01T22:43:03+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3593,7 +3593,7 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-01T02:11:06+00:00",
+     "checked": "2026-12-01T22:41:33+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4169,7 +4169,7 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-01T02:11:38+00:00",
+     "checked": "2026-12-01T22:41:34+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4732,7 +4732,7 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-01T02:12:07+00:00",
+     "checked": "2026-12-01T22:41:38+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5265,6 +5265,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-01T22:41:42+00:00",
+       "price": 399.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "identity": {
@@ -5275,11 +5286,11 @@
      },
      "retailer": "Platypus",
      "title": "Adrian Tassel Loafer",
-     "price": 279.99,
-     "was": 399.99,
+     "price": 399.99,
+     "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-01T02:12:41+00:00",
+     "checked": "2026-12-01T22:41:42+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -5315,20 +5326,19 @@
     "https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html"
    ],
    "deal": {
-    "label": "typical",
-    "price": 279.99,
-    "retailer": "Platypus",
+    "label": "high",
+    "price": 399.99,
+    "retailer": "Dr Martens NZ",
     "shop": null,
-    "url": "https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html",
+    "url": "https://www.drmartens.co.nz/adrian-tassel-smooth-loafer-22209001-blk.html",
     "typical": 299.99,
-    "pct_vs_typical": 6.666888896296543,
-    "was": 399.99,
-    "was_verified": true,
+    "pct_vs_typical": -33.33444448148272,
+    "was": null,
+    "was_verified": false,
     "days": 52,
     "reasons": [
-     "7% below its 90-day typical $299.99",
-     "30% off a verified RRP of $399.99",
-     "$120.00 cheaper than the next store"
+     "33% above its 90-day typical $299.99",
+     "same price as another store"
     ]
    }
   },
@@ -5874,7 +5884,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:42+00:00",
+     "checked": "2026-12-01T22:42:04+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -6441,7 +6451,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:42+00:00",
+     "checked": "2026-12-01T22:42:05+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -6997,7 +7007,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:44+00:00",
+     "checked": "2026-12-01T22:42:07+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7590,7 +7600,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:47+00:00",
+     "checked": "2026-12-01T22:42:12+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8146,7 +8156,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:52+00:00",
+     "checked": "2026-12-01T22:42:15+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8702,7 +8712,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:55+00:00",
+     "checked": "2026-12-01T22:42:18+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9258,7 +9268,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:12:59+00:00",
+     "checked": "2026-12-01T22:42:22+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9826,7 +9836,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:13:02+00:00",
+     "checked": "2026-12-01T22:42:27+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9988,7 +9998,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-01T02:13:07+00:00",
+     "checked": "2026-12-01T22:42:32+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -10549,7 +10559,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-01T02:13:42+00:00",
+     "checked": "2026-12-01T22:43:00+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10953,7 +10963,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:13:44+00:00",
+     "checked": "2026-12-01T22:43:02+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11351,7 +11361,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-01T02:13:45+00:00",
+     "checked": "2026-12-01T22:43:02+00:00",
      "error": null,
      "identity": {
       "ids": {
