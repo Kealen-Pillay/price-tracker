@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:41:43+00:00",
+ "updated": "2026-12-04T01:10:34+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3592,6 +3592,17 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-04T01:08:47+00:00",
+       "price": 399.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -3599,8 +3610,8 @@
      "price": 399.99,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-02T21:36:46+00:00",
+     "method": "magento",
+     "checked": "2026-12-04T01:08:47+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -3608,9 +3619,21 @@
       },
       "title": "Adrian Tassel Smooth Loafer"
      },
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9",
+      "UK 10"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 10",
+       "in_stock": true
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -4156,6 +4179,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-04T01:08:48+00:00",
+       "price": 399.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -4164,8 +4198,8 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-02T21:37:31+00:00",
-     "error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
+     "checked": "2026-12-04T01:08:48+00:00",
+     "error": null,
      "identity": {
       "ids": {
        "sku": "30917201.BRN"
@@ -4726,6 +4760,16 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-04T01:08:53+00:00",
+       "price": 399.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -4733,8 +4777,8 @@
      "price": 399.99,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-02T21:39:39+00:00",
+     "method": "magento",
+     "checked": "2026-12-04T01:08:53+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4742,9 +4786,20 @@
       },
       "title": "Adrian Tassel Loafer Arcadia"
      },
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 10",
+       "in_stock": false
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5274,6 +5329,17 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-04T01:08:57+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "identity": {
@@ -5284,15 +5350,31 @@
      },
      "retailer": "Platypus",
      "title": "Adrian Tassel Loafer",
-     "price": 399.99,
-     "was": null,
+     "price": 319.99,
+     "was": 399.99,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-02T21:40:13+00:00",
+     "method": "magento",
+     "checked": "2026-12-04T01:08:57+00:00",
      "error": null,
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9",
+      "UK 10"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 9.5",
+       "in_stock": false
+      },
+      {
+       "label": "UK 10",
+       "in_stock": true
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5308,19 +5390,20 @@
     "https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html"
    ],
    "deal": {
-    "label": "high",
-    "price": 399.99,
-    "retailer": "Dr Martens NZ",
+    "label": "typical",
+    "price": 319.99,
+    "retailer": "Platypus",
     "shop": null,
-    "url": "https://www.drmartens.co.nz/adrian-tassel-smooth-loafer-22209001-blk.html",
+    "url": "https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html",
     "typical": 299.99,
-    "pct_vs_typical": -33.33444448148272,
-    "was": null,
-    "was_verified": false,
-    "days": 53,
+    "pct_vs_typical": -6.666888896296543,
+    "was": 399.99,
+    "was_verified": true,
+    "days": 54,
     "reasons": [
-     "33% above its 90-day typical $299.99",
-     "same price as another store"
+     "7% above its 90-day typical $299.99",
+     "20% off a verified RRP of $399.99",
+     "$80.00 cheaper than the next store"
     ]
    }
   },
@@ -5869,6 +5952,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:34+00:00",
+       "price": 300.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -5877,7 +5971,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:42+00:00",
+     "checked": "2026-12-04T01:09:34+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -6447,6 +6541,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:34+00:00",
+       "price": 300.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -6455,7 +6560,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:42+00:00",
+     "checked": "2026-12-04T01:09:34+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7014,6 +7119,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:37+00:00",
+       "price": 300.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -7022,7 +7138,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:45+00:00",
+     "checked": "2026-12-04T01:09:37+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7070,7 +7186,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 51,
+    "days": 52,
     "reasons": [
      "0% below its 90-day typical $300.00",
      "same price as another store"
@@ -7618,6 +7734,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:39+00:00",
+       "price": 360.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -7626,7 +7753,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:48+00:00",
+     "checked": "2026-12-04T01:09:39+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8185,6 +8312,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:44+00:00",
+       "price": 360.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -8193,7 +8331,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:51+00:00",
+     "checked": "2026-12-04T01:09:44+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8752,6 +8890,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:49+00:00",
+       "price": 380.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -8760,7 +8909,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:56+00:00",
+     "checked": "2026-12-04T01:09:49+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9319,6 +9468,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:53+00:00",
+       "price": 380.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -9327,7 +9487,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:40:58+00:00",
+     "checked": "2026-12-04T01:09:53+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9898,6 +10058,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-04T01:09:56+00:00",
+       "price": 380.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -9906,7 +10077,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:41:01+00:00",
+     "checked": "2026-12-04T01:09:56+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9956,7 +10127,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 53,
+    "days": 54,
     "reasons": [
      "0% below its 90-day typical $360.00",
      "same price as another store"
@@ -10068,7 +10239,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-02T21:41:04+00:00",
+     "checked": "2026-12-04T01:09:59+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -10632,6 +10803,17 @@
         "US 10",
         "US 11"
        ]
+      },
+      {
+       "t": "2026-12-04T01:10:32+00:00",
+       "price": 360.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "US 10",
+        "US 11"
+       ]
       }
      ],
      "retailer": "JD Sports",
@@ -10640,7 +10822,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-02T21:41:40+00:00",
+     "checked": "2026-12-04T01:10:32+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10693,7 +10875,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 49,
+    "days": 50,
     "reasons": [
      "0% below its 90-day typical $360.00"
     ]
@@ -11043,6 +11225,13 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-04T01:10:34+00:00",
+       "price": 143.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD"
       }
      ],
      "retailer": "JB Hi-Fi",
@@ -11051,7 +11240,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:41:42+00:00",
+     "checked": "2026-12-04T01:10:34+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11084,7 +11273,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 49,
+    "days": 50,
     "reasons": [
      "0% below its 90-day typical $143.99"
     ]
@@ -11448,6 +11637,13 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-04T01:10:34+00:00",
+       "price": 139.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD"
       }
      ],
      "retailer": "Orbitkey",
@@ -11456,7 +11652,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-02T21:41:42+00:00",
+     "checked": "2026-12-04T01:10:34+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11489,7 +11685,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 50,
+    "days": 51,
     "reasons": [
      "0% below its 90-day typical $139.00"
     ]

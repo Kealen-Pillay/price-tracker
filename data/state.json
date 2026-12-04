@@ -1,5 +1,5 @@
 {
- "telegram_offset": 640168651,
+ "telegram_offset": 640168652,
  "alerts": {
   "dior-sauvage-edp-100ml|https://www.chemistwarehouse.co.nz/buy/93191/christian-dior-sauvage-eau-de-parfum-100ml": {},
   "dior-sauvage-edp-100ml|https://pricespy.co.nz/product.php?p=4682013": {},
@@ -38,10 +38,9 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 139,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 140,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
-  "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1,
-  "dr-martens-adrian-tassel-loafer|https://www.drmartens.co.nz/adrian-tassel-loafer-30917201-brn.html": 1
+  "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1
  },
  "deals": {
   "dior-sauvage-edp-100ml": "typical",
@@ -51,7 +50,7 @@
   "prada-paradigme-edp-100ml": "good",
   "ysl-myslf-le-parfum-100ml": "great",
   "armani-stronger-with-you-intensely-100ml": "good",
-  "dr-martens-adrian-tassel-loafer": "high",
+  "dr-martens-adrian-tassel-loafer": "typical",
   "birkenstock-arizona": "typical",
   "birkenstock-boston": "typical",
   "salomon-xt-6": "typical",
@@ -144,13 +143,13 @@
     1,
     1,
     1,
-    1,
-    1,
-    1,
     0,
+    1,
+    1,
+    1,
     1
    ],
-   "last_ok": "2026-12-02T21:39:39+00:00",
+   "last_ok": "2026-12-04T01:08:53+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-02T21:37:31+00:00"
   },
@@ -170,7 +169,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-02T21:40:13+00:00",
+   "last_ok": "2026-12-04T01:08:57+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -190,7 +189,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-02T21:41:01+00:00"
+   "last_ok": "2026-12-04T01:09:56+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -208,9 +207,9 @@
     0,
     1
    ],
-   "last_ok": "2026-12-02T21:41:40+00:00",
+   "last_ok": "2026-12-04T01:10:32+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-02T21:41:04+00:00"
+   "last_error_at": "2026-12-04T01:09:59+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
@@ -228,7 +227,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-02T21:41:42+00:00"
+   "last_ok": "2026-12-04T01:10:34+00:00"
   },
   "www.orbitkey.com.au": {
    "name": "Orbitkey",
@@ -246,7 +245,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-02T21:41:42+00:00"
+   "last_ok": "2026-12-04T01:10:34+00:00"
   },
   "www.pbtech.co.nz": {
    "name": "PB Tech",
