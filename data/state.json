@@ -1,5 +1,5 @@
 {
- "telegram_offset": 640168652,
+ "telegram_offset": 640168654,
  "alerts": {
   "dior-sauvage-edp-100ml|https://www.chemistwarehouse.co.nz/buy/93191/christian-dior-sauvage-eau-de-parfum-100ml": {},
   "dior-sauvage-edp-100ml|https://pricespy.co.nz/product.php?p=4682013": {},
@@ -38,7 +38,7 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 146,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 147,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
   "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1
  },
@@ -149,7 +149,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-06T13:33:32+00:00",
+   "last_ok": "2026-12-06T22:48:35+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-02T21:37:31+00:00"
   },
@@ -169,7 +169,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-06T13:33:34+00:00",
+   "last_ok": "2026-12-06T22:48:38+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -189,7 +189,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-06T13:33:58+00:00"
+   "last_ok": "2026-12-06T22:48:59+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -207,9 +207,9 @@
     0,
     1
    ],
-   "last_ok": "2026-12-06T13:34:37+00:00",
+   "last_ok": "2026-12-06T22:49:36+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-06T13:34:01+00:00"
+   "last_error_at": "2026-12-06T22:49:04+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
@@ -290,5 +290,23 @@
   "salomon-xt-6",
   "monitor-arm",
   "orbitkey-desk-mat-slim"
+ ],
+ "last_removed": [
+  {
+   "id": "monitor-arm",
+   "kind": "electronics",
+   "name": "Mbeat Activiva Heavy Duty Monitor Arm (curved screens)",
+   "urls": [
+    "https://www.jbhifi.co.nz/products/mbeat-activiva-heavy-duty-single-monitor-screen-gas-spring-monitor-arm-for-flat-panel-curved-screen-black-space-grey"
+   ]
+  },
+  {
+   "id": "orbitkey-desk-mat-slim",
+   "kind": "electronics",
+   "name": "Orbitkey Desk Mat Slim",
+   "urls": [
+    "https://www.orbitkey.com.au/products/desk-mat-slim"
+   ]
+  }
  ]
 }

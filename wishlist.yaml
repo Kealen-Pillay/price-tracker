@@ -5,21 +5,53 @@
 # built-in US->UK/EU conversion for a brand (half sizes a brand doesn't make map to both neighbouring sizes).
 profile:
   gender: men
-  shoe_size: {system: US, min: 10, max: 11.5}
-  # Alerts in these NZ hours wait for a morning batch, except 🎯 target hits and 🔥 great deals (sent immediately).
-  quiet_hours: "22:00-07:00"
+  shoe_size:
+    system: US
+    min: 10
+    max: 11.5
+  quiet_hours: 22:00-07:00
   brand_sizes:
-    Dr Martens: {UK: [9, 10]}
-    Birkenstock: {EU: [43, 44], width: Regular}
-    Salomon: {UK: [9.5, 11]}
-  # Prices from comparison sites (PriceSpy) only count when they come from one of these shops, new and in stock.
-  # Other sellers are shown on the dashboard but never set the price or alert.
-  trusted_shops: [Chemist Warehouse, Farmers, Life Pharmacy, Unichem, Bargain Chemist, MECCA, Sephora,
-    Ballantynes, David Jones, "Smith & Caughey's", PB Tech, JB Hi-Fi, Noel Leeming, Harvey Norman, Mighty Ape,
-    Computer Lounge, Ascent, The Warehouse, Warehouse Stationery, JD Sports, Foot Locker, Platypus, Hype DC,
-    Rebel Sport, Dr Martens, Birkenstock]
+    Dr Martens:
+      UK:
+      - 9
+      - 10
+    Birkenstock:
+      EU:
+      - 43
+      - 44
+      width: Regular
+    Salomon:
+      UK:
+      - 9.5
+      - 11
+  trusted_shops:
+  - Chemist Warehouse
+  - Farmers
+  - Life Pharmacy
+  - Unichem
+  - Bargain Chemist
+  - MECCA
+  - Sephora
+  - Ballantynes
+  - David Jones
+  - Smith & Caughey's
+  - PB Tech
+  - JB Hi-Fi
+  - Noel Leeming
+  - Harvey Norman
+  - Mighty Ape
+  - Computer Lounge
+  - Ascent
+  - The Warehouse
+  - Warehouse Stationery
+  - JD Sports
+  - Foot Locker
+  - Platypus
+  - Hype DC
+  - Rebel Sport
+  - Dr Martens
+  - Birkenstock
 items:
-# ---------------------------------------------------------------- Shoes
 - id: dr-martens-adrian-tassel-loafer
   kind: shoes
   brand: Dr Martens
@@ -54,14 +86,3 @@ items:
   urls:
   - https://www.jdsports.co.nz/products/xt6-120733321
   - https://www.jdsports.co.nz/products/xt6-120119224
-# ---------------------------------------------------------------- Desk setup
-- id: monitor-arm
-  kind: electronics
-  name: Mbeat Activiva Heavy Duty Monitor Arm (curved screens)
-  urls:
-  - https://www.jbhifi.co.nz/products/mbeat-activiva-heavy-duty-single-monitor-screen-gas-spring-monitor-arm-for-flat-panel-curved-screen-black-space-grey
-- id: orbitkey-desk-mat-slim
-  kind: electronics
-  name: Orbitkey Desk Mat Slim
-  urls:
-  - https://www.orbitkey.com.au/products/desk-mat-slim
