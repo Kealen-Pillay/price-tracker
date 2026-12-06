@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:16:11+00:00",
+ "updated": "2026-12-06T01:43:29+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3622,7 +3622,7 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-05T17:15:05+00:00",
+     "checked": "2026-12-06T01:42:21+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4220,7 +4220,7 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-05T17:15:06+00:00",
+     "checked": "2026-12-06T01:42:22+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4810,7 +4810,7 @@
      "was": null,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-05T17:15:09+00:00",
+     "checked": "2026-12-06T01:42:25+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5397,7 +5397,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-05T17:15:12+00:00",
+     "checked": "2026-12-06T01:42:29+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -6025,7 +6025,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:13+00:00",
+     "checked": "2026-12-06T01:42:30+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -6625,7 +6625,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:13+00:00",
+     "checked": "2026-12-06T01:42:30+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7214,7 +7214,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:16+00:00",
+     "checked": "2026-12-06T01:42:33+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7840,7 +7840,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:18+00:00",
+     "checked": "2026-12-06T01:42:36+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8429,7 +8429,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:23+00:00",
+     "checked": "2026-12-06T01:42:39+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9018,7 +9018,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:27+00:00",
+     "checked": "2026-12-06T01:42:42+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9607,7 +9607,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:31+00:00",
+     "checked": "2026-12-06T01:42:44+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10208,7 +10208,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:15:34+00:00",
+     "checked": "2026-12-06T01:42:48+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10370,7 +10370,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-05T17:15:38+00:00",
+     "checked": "2026-12-06T01:42:53+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -10964,7 +10964,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-05T17:16:09+00:00",
+     "checked": "2026-12-06T01:43:26+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11389,7 +11389,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:16:11+00:00",
+     "checked": "2026-12-06T01:43:28+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11808,7 +11808,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-05T17:16:11+00:00",
+     "checked": "2026-12-06T01:43:29+00:00",
      "error": null,
      "identity": {
       "ids": {
