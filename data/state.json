@@ -38,7 +38,7 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 160,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 161,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
   "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1
  },
@@ -50,7 +50,7 @@
   "prada-paradigme-edp-100ml": "good",
   "ysl-myslf-le-parfum-100ml": "great",
   "armani-stronger-with-you-intensely-100ml": "good",
-  "dr-martens-adrian-tassel-loafer": "typical",
+  "dr-martens-adrian-tassel-loafer": "good",
   "birkenstock-arizona": "typical",
   "birkenstock-boston": "typical",
   "salomon-xt-6": "typical",
@@ -149,7 +149,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-15T19:34:45+00:00",
+   "last_ok": "2026-12-16T09:14:10+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-02T21:37:31+00:00"
   },
@@ -169,7 +169,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-15T19:34:48+00:00",
+   "last_ok": "2026-12-16T09:14:52+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -189,7 +189,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-15T19:35:10+00:00"
+   "last_ok": "2026-12-16T09:15:13+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -207,9 +207,9 @@
     0,
     1
    ],
-   "last_ok": "2026-12-15T19:36:10+00:00",
+   "last_ok": "2026-12-16T09:15:50+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-15T19:35:14+00:00"
+   "last_error_at": "2026-12-16T09:15:16+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
@@ -281,7 +281,12 @@
   "www.platypusshoes.co.nz": "ok",
   "www.orbitkey.com.au": "ok"
  },
- "queued_alerts": [],
+ "queued_alerts": [
+  "📉 <b>Dr Martens Adrian Tassel Loafer (black / brown / red)</b>\n<b>$319.99</b> at Dr Martens NZ (Adrian Tassel Smooth Loafer) · was $399.99 (save $80.00)\nDown 20% from $399.99\n👟 Your sizes: UK 9, UK 10\n👍 Good deal: 13% below its 90-day typical $319.99\n<a href=\"https://www.drmartens.co.nz/adrian-tassel-smooth-loafer-22209001-blk.html\">View deal →</a>",
+  "📉 <b>Dr Martens Adrian Tassel Loafer (black / brown / red)</b>\n<b>$279.99</b> at Dr Martens NZ (Adrian Tassel Loafer Crazy Horse) · was $399.99 (save $120.00)\nDown 30% from $399.99\n🏆 Lowest price seen\n👟 Your sizes: UK 9, UK 10\n👍 Good deal: 13% below its 90-day typical $319.99\n<a href=\"https://www.drmartens.co.nz/adrian-tassel-loafer-30917201-brn.html\">View deal →</a>",
+  "📉 <b>Dr Martens Adrian Tassel Loafer (black / brown / red)</b>\n<b>$319.99</b> at Dr Martens NZ (Adrian Tassel Loafer Arcadia) · was $399.99 (save $80.00)\nDown 20% from $399.99\n👟 Your sizes: UK 9\n👍 Good deal: 13% below its 90-day typical $319.99\n<a href=\"https://www.drmartens.co.nz/adrian-tassel-loafer-arcadia-14573601-red.html\">View deal →</a>",
+  "📉 <b>Dr Martens Adrian Tassel Loafer (black / brown / red)</b>\n<b>$279.99</b> at Platypus · was $399.99 (save $120.00)\nDown 13% from $319.99\n👟 Your sizes: UK 9, UK 10\n👍 Good deal: 13% below its 90-day typical $319.99\n<a href=\"https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html\">View deal →</a>"
+ ],
  "menu_hash": "39588481ea7d21cb7f644748bdbeaa5b665e4f7b",
  "wishlist_order": [
   "dr-martens-adrian-tassel-loafer",
