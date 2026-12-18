@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:03:11+00:00",
+ "updated": "2026-12-18T20:34:14+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3713,6 +3713,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-18T20:33:11+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -3721,7 +3732,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T15:02:07+00:00",
+     "checked": "2026-12-18T20:33:11+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4410,6 +4421,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-18T20:33:12+00:00",
+       "price": 279.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -4418,7 +4440,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T15:02:08+00:00",
+     "checked": "2026-12-18T20:33:12+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5090,6 +5112,16 @@
        "sizes_in": [
         "UK 9"
        ]
+      },
+      {
+       "t": "2026-12-18T20:33:15+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -5098,7 +5130,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T15:02:11+00:00",
+     "checked": "2026-12-18T20:33:15+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5770,6 +5802,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-18T20:33:19+00:00",
+       "price": 279.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "identity": {
@@ -5784,7 +5827,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T15:02:16+00:00",
+     "checked": "2026-12-18T20:33:19+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -5820,18 +5863,18 @@
     "https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html"
    ],
    "deal": {
-    "label": "good",
+    "label": "typical",
     "price": 279.99,
     "retailer": "Dr Martens NZ",
     "shop": null,
     "url": "https://www.drmartens.co.nz/adrian-tassel-loafer-30917201-brn.html",
-    "typical": 309.99,
-    "pct_vs_typical": 9.677731539727088,
+    "typical": 299.99,
+    "pct_vs_typical": 6.666888896296543,
     "was": 399.99,
     "was_verified": true,
-    "days": 64,
+    "days": 65,
     "reasons": [
-     "10% below its 90-day typical $309.99",
+     "7% below its 90-day typical $299.99",
      "30% off a verified RRP of $399.99",
      "same price as another store"
     ]
@@ -6510,8 +6553,8 @@
      "price": 300.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:17+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:20+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7209,8 +7252,8 @@
      "price": 300.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:18+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:20+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7897,8 +7940,8 @@
      "price": 300.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:22+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:22+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8641,8 +8684,8 @@
      "price": 360.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:25+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:26+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9328,8 +9371,8 @@
      "price": 360.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:27+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:28+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10016,8 +10059,8 @@
      "price": 380.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:30+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:31+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10704,8 +10747,8 @@
      "price": 380.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:35+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:36+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11404,8 +11447,8 @@
      "price": 380.0,
      "was": null,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-18T15:02:38+00:00",
+     "method": "shopify",
+     "checked": "2026-12-18T20:33:39+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11567,7 +11610,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T15:02:43+00:00",
+     "checked": "2026-12-18T20:33:41+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -12260,7 +12303,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T15:03:10+00:00",
+     "checked": "2026-12-18T20:34:13+00:00",
      "error": null,
      "identity": {
       "ids": {
