@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:28:28+00:00",
+ "updated": "2026-12-18T15:03:11+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3721,7 +3721,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T05:27:21+00:00",
+     "checked": "2026-12-18T15:02:07+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4418,7 +4418,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T05:27:22+00:00",
+     "checked": "2026-12-18T15:02:08+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5098,7 +5098,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T05:27:24+00:00",
+     "checked": "2026-12-18T15:02:11+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5784,7 +5784,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-18T05:27:28+00:00",
+     "checked": "2026-12-18T15:02:16+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -6511,7 +6511,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:29+00:00",
+     "checked": "2026-12-18T15:02:17+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7210,7 +7210,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:31+00:00",
+     "checked": "2026-12-18T15:02:18+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7898,7 +7898,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:33+00:00",
+     "checked": "2026-12-18T15:02:22+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8624,6 +8624,16 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-18T15:02:25+00:00",
+       "price": 360.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -8632,7 +8642,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:36+00:00",
+     "checked": "2026-12-18T15:02:25+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8643,8 +8653,7 @@
      },
      "identity_note": "product id changed (shopify:8326831997226 → productGroupID:8326831997226): was “Boston”, now “Boston”",
      "sizes_in": [
-      "EU 43",
-      "EU 44"
+      "EU 43"
      ],
      "my_sizes": [
       {
@@ -8653,7 +8662,7 @@
       },
       {
        "label": "EU 44",
-       "in_stock": true
+       "in_stock": false
       }
      ],
      "size_status": "ok",
@@ -9320,7 +9329,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:40+00:00",
+     "checked": "2026-12-18T15:02:27+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10008,7 +10017,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:43+00:00",
+     "checked": "2026-12-18T15:02:30+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10696,7 +10705,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:46+00:00",
+     "checked": "2026-12-18T15:02:35+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11396,7 +11405,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:51+00:00",
+     "checked": "2026-12-18T15:02:38+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11558,7 +11567,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:27:54+00:00",
+     "checked": "2026-12-18T15:02:43+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -12251,7 +12260,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-18T05:28:26+00:00",
+     "checked": "2026-12-18T15:03:10+00:00",
      "error": null,
      "identity": {
       "ids": {

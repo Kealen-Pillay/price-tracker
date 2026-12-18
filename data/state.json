@@ -38,7 +38,7 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 166,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 167,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
   "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1
  },
@@ -149,7 +149,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-18T05:27:24+00:00",
+   "last_ok": "2026-12-18T15:02:11+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-02T21:37:31+00:00"
   },
@@ -169,7 +169,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-18T05:27:28+00:00",
+   "last_ok": "2026-12-18T15:02:16+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -189,7 +189,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-18T05:27:51+00:00"
+   "last_ok": "2026-12-18T15:02:38+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -207,9 +207,9 @@
     0,
     1
    ],
-   "last_ok": "2026-12-18T05:28:26+00:00",
+   "last_ok": "2026-12-18T15:03:10+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-18T05:27:54+00:00"
+   "last_error_at": "2026-12-18T15:02:43+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
@@ -281,7 +281,9 @@
   "www.platypusshoes.co.nz": "ok",
   "www.orbitkey.com.au": "ok"
  },
- "queued_alerts": [],
+ "queued_alerts": [
+  "⏳ <b>Birkenstock Boston (brown / olive / taupe)</b>\n<b>$360.00</b> at Birkenstock NZ (Boston)\nOnly EU 43 left in your sizes\n👟 Your sizes: EU 43\n• Typical price: 0% below its 90-day typical $360.00\n<a href=\"https://www.birkenstock.co.nz/products/boston-oiled-leather-habana\">View deal →</a>"
+ ],
  "menu_hash": "39588481ea7d21cb7f644748bdbeaa5b665e4f7b",
  "wishlist_order": [
   "dr-martens-adrian-tassel-loafer",
