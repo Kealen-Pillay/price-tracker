@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:52:07+00:00",
+ "updated": "2026-12-19T23:05:52+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3724,6 +3724,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-19T23:04:48+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -3732,7 +3743,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T19:51:01+00:00",
+     "checked": "2026-12-19T23:04:48+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4432,6 +4443,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-19T23:04:49+00:00",
+       "price": 279.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -4440,7 +4462,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T19:51:01+00:00",
+     "checked": "2026-12-19T23:04:49+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5122,6 +5144,16 @@
        "sizes_in": [
         "UK 9"
        ]
+      },
+      {
+       "t": "2026-12-19T23:04:53+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
@@ -5130,7 +5162,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T19:51:06+00:00",
+     "checked": "2026-12-19T23:04:53+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5813,6 +5845,17 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-19T23:04:57+00:00",
+       "price": 279.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "identity": {
@@ -5827,7 +5870,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T19:51:08+00:00",
+     "checked": "2026-12-19T23:04:57+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -5872,7 +5915,7 @@
     "pct_vs_typical": 6.666888896296543,
     "was": 399.99,
     "was_verified": true,
-    "days": 65,
+    "days": 66,
     "reasons": [
      "7% below its 90-day typical $299.99",
      "30% off a verified RRP of $399.99",
@@ -6565,7 +6608,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:09+00:00",
+     "checked": "2026-12-19T23:04:58+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7275,7 +7318,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:10+00:00",
+     "checked": "2026-12-19T23:04:58+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7974,7 +8017,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:13+00:00",
+     "checked": "2026-12-19T23:05:03+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8728,7 +8771,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:17+00:00",
+     "checked": "2026-12-19T23:05:06+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9426,7 +9469,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:21+00:00",
+     "checked": "2026-12-19T23:05:09+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10125,7 +10168,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:25+00:00",
+     "checked": "2026-12-19T23:05:13+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10824,7 +10867,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:29+00:00",
+     "checked": "2026-12-19T23:05:16+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11535,7 +11578,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-19T19:51:32+00:00",
+     "checked": "2026-12-19T23:05:18+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11697,7 +11740,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-19T19:51:35+00:00",
+     "checked": "2026-12-19T23:05:21+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -12401,7 +12444,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-19T19:52:05+00:00",
+     "checked": "2026-12-19T23:05:51+00:00",
      "error": null,
      "identity": {
       "ids": {
