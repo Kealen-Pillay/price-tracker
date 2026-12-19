@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:17:51+00:00",
+ "updated": "2026-12-19T14:15:54+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3732,7 +3732,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T05:16:40+00:00",
+     "checked": "2026-12-19T14:14:36+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4440,7 +4440,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T05:16:41+00:00",
+     "checked": "2026-12-19T14:14:37+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5130,7 +5130,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T05:16:46+00:00",
+     "checked": "2026-12-19T14:14:39+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5827,7 +5827,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-19T05:16:48+00:00",
+     "checked": "2026-12-19T14:14:42+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -6546,6 +6546,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:14:43+00:00",
+       "price": 300.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -6553,8 +6564,8 @@
      "price": 300.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:16:49+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:14:43+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7245,6 +7256,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:14:45+00:00",
+       "price": 300.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -7252,8 +7274,8 @@
      "price": 300.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:16:49+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:14:45+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7933,6 +7955,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:14:48+00:00",
+       "price": 300.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -7940,8 +7973,8 @@
      "price": 300.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:16:53+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:14:48+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7989,7 +8022,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 62,
+    "days": 63,
     "reasons": [
      "0% below its 90-day typical $300.00",
      "same price as another store"
@@ -8684,8 +8717,8 @@
      "price": 360.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:16:55+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:14:52+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9364,6 +9397,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:14:56+00:00",
+       "price": 360.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -9371,8 +9415,8 @@
      "price": 360.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:17:00+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:14:56+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10052,6 +10096,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:15:00+00:00",
+       "price": 380.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -10059,8 +10114,8 @@
      "price": 380.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:17:02+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:15:00+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10740,6 +10795,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:15:03+00:00",
+       "price": 380.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -10747,8 +10813,8 @@
      "price": 380.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:17:07+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:15:03+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11440,6 +11506,17 @@
         "EU 43",
         "EU 44"
        ]
+      },
+      {
+       "t": "2026-12-19T14:15:06+00:00",
+       "price": 380.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "EU 43",
+        "EU 44"
+       ]
       }
      ],
      "retailer": "Birkenstock NZ",
@@ -11447,8 +11524,8 @@
      "price": 380.0,
      "was": null,
      "in_stock": true,
-     "method": "shopify",
-     "checked": "2026-12-19T05:17:12+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-19T14:15:06+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11498,7 +11575,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 64,
+    "days": 65,
     "reasons": [
      "0% below its 90-day typical $360.00",
      "same price as another store"
@@ -11610,7 +11687,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-19T05:17:15+00:00",
+     "checked": "2026-12-19T14:15:11+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -12295,6 +12372,17 @@
         "US 10",
         "US 11"
        ]
+      },
+      {
+       "t": "2026-12-19T14:15:52+00:00",
+       "price": 360.0,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "US 10",
+        "US 11"
+       ]
       }
      ],
      "retailer": "JD Sports",
@@ -12303,7 +12391,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-19T05:17:49+00:00",
+     "checked": "2026-12-19T14:15:52+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12356,7 +12444,7 @@
     "pct_vs_typical": 0.0,
     "was": null,
     "was_verified": false,
-    "days": 60,
+    "days": 61,
     "reasons": [
      "0% below its 90-day typical $360.00"
     ]
