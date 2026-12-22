@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:11:50+00:00",
+ "updated": "2026-12-22T11:44:26+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3765,8 +3765,8 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-22T02:10:21+00:00",
-     "error": null,
+     "checked": "2026-12-22T11:40:23+00:00",
+     "error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
        "sku": "22209001.BLK"
@@ -4498,15 +4498,22 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-22T11:42:31+00:00",
+       "price": 279.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD"
       }
      ],
      "retailer": "Dr Martens NZ",
      "title": "Adrian Tassel Loafer Crazy Horse",
      "price": 279.99,
-     "was": 399.99,
+     "was": null,
      "in_stock": true,
-     "method": "magento",
-     "checked": "2026-12-22T02:10:21+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-22T11:42:31+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4514,21 +4521,9 @@
       },
       "title": "Adrian Tassel Loafer Crazy Horse"
      },
-     "sizes_in": [
-      "UK 9",
-      "UK 10"
-     ],
-     "my_sizes": [
-      {
-       "label": "UK 9",
-       "in_stock": true
-      },
-      {
-       "label": "UK 10",
-       "in_stock": true
-      }
-     ],
-     "size_status": "ok",
+     "sizes_in": null,
+     "my_sizes": null,
+     "size_status": "unknown",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5218,15 +5213,22 @@
        "sizes_in": [
         "UK 9"
        ]
+      },
+      {
+       "t": "2026-12-22T11:42:38+00:00",
+       "price": 319.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD"
       }
      ],
      "retailer": "Dr Martens NZ",
      "title": "Adrian Tassel Loafer Arcadia",
      "price": 319.99,
-     "was": 399.99,
+     "was": null,
      "in_stock": true,
-     "method": "magento",
-     "checked": "2026-12-22T02:10:24+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-22T11:42:38+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5234,20 +5236,9 @@
       },
       "title": "Adrian Tassel Loafer Arcadia"
      },
-     "sizes_in": [
-      "UK 9"
-     ],
-     "my_sizes": [
-      {
-       "label": "UK 9",
-       "in_stock": true
-      },
-      {
-       "label": "UK 10",
-       "in_stock": false
-      }
-     ],
-     "size_status": "ok",
+     "sizes_in": null,
+     "my_sizes": null,
+     "size_status": "unknown",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5942,6 +5933,13 @@
         "UK 9",
         "UK 10"
        ]
+      },
+      {
+       "t": "2026-12-22T11:42:44+00:00",
+       "price": 279.99,
+       "was": null,
+       "in_stock": true,
+       "cur": "NZD"
       }
      ],
      "identity": {
@@ -5953,30 +5951,14 @@
      "retailer": "Platypus",
      "title": "Adrian Tassel Loafer",
      "price": 279.99,
-     "was": 399.99,
+     "was": null,
      "in_stock": true,
-     "method": "magento",
-     "checked": "2026-12-22T02:10:27+00:00",
+     "method": "json-ld",
+     "checked": "2026-12-22T11:42:44+00:00",
      "error": null,
-     "sizes_in": [
-      "UK 9",
-      "UK 10"
-     ],
-     "my_sizes": [
-      {
-       "label": "UK 9",
-       "in_stock": true
-      },
-      {
-       "label": "UK 9.5",
-       "in_stock": false
-      },
-      {
-       "label": "UK 10",
-       "in_stock": true
-      }
-     ],
-     "size_status": "ok",
+     "sizes_in": null,
+     "my_sizes": null,
+     "size_status": "unknown",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5999,12 +5981,11 @@
     "url": "https://www.drmartens.co.nz/adrian-tassel-loafer-30917201-brn.html",
     "typical": 299.99,
     "pct_vs_typical": 6.666888896296543,
-    "was": 399.99,
-    "was_verified": true,
+    "was": null,
+    "was_verified": false,
     "days": 68,
     "reasons": [
      "7% below its 90-day typical $299.99",
-     "30% off a verified RRP of $399.99",
      "same price as another store"
     ]
    }
@@ -6716,7 +6697,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:28+00:00",
+     "checked": "2026-12-22T11:43:06+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7448,7 +7429,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:28+00:00",
+     "checked": "2026-12-22T11:43:06+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8169,7 +8150,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:33+00:00",
+     "checked": "2026-12-22T11:43:11+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8943,7 +8924,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:36+00:00",
+     "checked": "2026-12-22T11:43:15+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9663,7 +9644,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:39+00:00",
+     "checked": "2026-12-22T11:43:18+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10384,7 +10365,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:42+00:00",
+     "checked": "2026-12-22T11:43:21+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11105,7 +11086,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:45+00:00",
+     "checked": "2026-12-22T11:43:24+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11838,7 +11819,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-22T02:10:49+00:00",
+     "checked": "2026-12-22T11:43:26+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12000,7 +11981,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-22T02:10:53+00:00",
+     "checked": "2026-12-22T11:43:28+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -12726,7 +12707,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-22T02:11:48+00:00",
+     "checked": "2026-12-22T11:44:24+00:00",
      "error": null,
      "identity": {
       "ids": {
