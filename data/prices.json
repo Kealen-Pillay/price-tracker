@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:34:33+00:00",
+ "updated": "2026-12-23T19:02:44+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3764,15 +3764,26 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-23T19:01:16+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
      "title": "Adrian Tassel Smooth Loafer",
      "price": 319.99,
-     "was": null,
+     "was": 399.99,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-23T11:31:14+00:00",
+     "method": "magento",
+     "checked": "2026-12-23T19:01:16+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -3780,9 +3791,21 @@
       },
       "title": "Adrian Tassel Smooth Loafer"
      },
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9",
+      "UK 10"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 10",
+       "in_stock": true
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -4518,15 +4541,26 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-23T19:01:17+00:00",
+       "price": 279.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
      "title": "Adrian Tassel Loafer Crazy Horse",
      "price": 279.99,
-     "was": null,
+     "was": 399.99,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-23T11:31:43+00:00",
+     "method": "magento",
+     "checked": "2026-12-23T19:01:17+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4534,9 +4568,21 @@
       },
       "title": "Adrian Tassel Loafer Crazy Horse"
      },
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9",
+      "UK 10"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 10",
+       "in_stock": true
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5250,15 +5296,25 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-23T19:01:19+00:00",
+       "price": 319.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9"
+       ]
       }
      ],
      "retailer": "Dr Martens NZ",
      "title": "Adrian Tassel Loafer Arcadia",
      "price": 319.99,
-     "was": null,
+     "was": 399.99,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-23T11:32:10+00:00",
+     "method": "magento",
+     "checked": "2026-12-23T19:01:19+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5266,9 +5322,20 @@
       },
       "title": "Adrian Tassel Loafer Arcadia"
      },
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 10",
+       "in_stock": false
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -5988,6 +6055,17 @@
        "was": null,
        "in_stock": true,
        "cur": "NZD"
+      },
+      {
+       "t": "2026-12-23T19:01:23+00:00",
+       "price": 279.99,
+       "was": 399.99,
+       "in_stock": true,
+       "cur": "NZD",
+       "sizes_in": [
+        "UK 9",
+        "UK 10"
+       ]
       }
      ],
      "identity": {
@@ -5999,14 +6077,30 @@
      "retailer": "Platypus",
      "title": "Adrian Tassel Loafer",
      "price": 279.99,
-     "was": null,
+     "was": 399.99,
      "in_stock": true,
-     "method": "json-ld",
-     "checked": "2026-12-23T11:32:59+00:00",
+     "method": "magento",
+     "checked": "2026-12-23T19:01:23+00:00",
      "error": null,
-     "sizes_in": null,
-     "my_sizes": null,
-     "size_status": "unknown",
+     "sizes_in": [
+      "UK 9",
+      "UK 10"
+     ],
+     "my_sizes": [
+      {
+       "label": "UK 9",
+       "in_stock": true
+      },
+      {
+       "label": "UK 9.5",
+       "in_stock": false
+      },
+      {
+       "label": "UK 10",
+       "in_stock": true
+      }
+     ],
+     "size_status": "ok",
      "shop": null,
      "shop_offers": null,
      "note": null
@@ -6029,11 +6123,12 @@
     "url": "https://www.drmartens.co.nz/adrian-tassel-loafer-30917201-brn.html",
     "typical": 299.99,
     "pct_vs_typical": 6.666888896296543,
-    "was": null,
-    "was_verified": false,
+    "was": 399.99,
+    "was_verified": true,
     "days": 69,
     "reasons": [
      "7% below its 90-day typical $299.99",
+     "30% off a verified RRP of $399.99",
      "same price as another store"
     ]
    }
@@ -6756,7 +6851,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:26+00:00",
+     "checked": "2026-12-23T19:01:24+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7499,7 +7594,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:26+00:00",
+     "checked": "2026-12-23T19:01:25+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8231,7 +8326,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:30+00:00",
+     "checked": "2026-12-23T19:01:28+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9016,7 +9111,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:35+00:00",
+     "checked": "2026-12-23T19:01:31+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9748,7 +9843,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:37+00:00",
+     "checked": "2026-12-23T19:01:33+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10480,7 +10575,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:39+00:00",
+     "checked": "2026-12-23T19:01:38+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11212,7 +11307,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:43+00:00",
+     "checked": "2026-12-23T19:01:42+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11956,7 +12051,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-23T11:33:47+00:00",
+     "checked": "2026-12-23T19:01:45+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12118,7 +12213,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-23T11:33:52+00:00",
+     "checked": "2026-12-23T19:01:48+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -12855,7 +12950,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-23T11:34:32+00:00",
+     "checked": "2026-12-23T19:02:42+00:00",
      "error": null,
      "identity": {
       "ids": {
