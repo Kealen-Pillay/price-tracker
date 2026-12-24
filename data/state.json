@@ -38,7 +38,7 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 186,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 187,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
   "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1
  },
@@ -139,17 +139,17 @@
     1,
     1,
     1,
-    1,
-    1,
-    1,
     0,
+    1,
+    1,
+    1,
     1,
     1,
     1,
     1,
     1
    ],
-   "last_ok": "2026-12-24T11:30:51+00:00",
+   "last_ok": "2026-12-24T18:46:32+00:00",
    "last_error": "No price found on page (http status 200). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-24T00:25:14+00:00"
   },
@@ -169,7 +169,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-24T11:30:53+00:00",
+   "last_ok": "2026-12-24T18:46:36+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -189,7 +189,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-24T11:31:14+00:00"
+   "last_ok": "2026-12-24T18:46:54+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -207,9 +207,9 @@
     0,
     1
    ],
-   "last_ok": "2026-12-24T11:31:47+00:00",
+   "last_ok": "2026-12-24T18:47:50+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-24T11:31:16+00:00"
+   "last_error_at": "2026-12-24T18:46:57+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
