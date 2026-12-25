@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:46:23+00:00",
+ "updated": "2026-12-25T21:22:55+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3801,7 +3801,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-25T15:45:16+00:00",
+     "checked": "2026-12-25T21:20:32+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4614,7 +4614,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-25T15:45:18+00:00",
+     "checked": "2026-12-25T21:20:33+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5402,7 +5402,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-25T15:45:22+00:00",
+     "checked": "2026-12-25T21:20:37+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -6204,7 +6204,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-25T15:45:27+00:00",
+     "checked": "2026-12-25T21:20:41+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -6997,7 +6997,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:27+00:00",
+     "checked": "2026-12-25T21:20:42+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7762,7 +7762,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:28+00:00",
+     "checked": "2026-12-25T21:20:43+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8516,7 +8516,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:31+00:00",
+     "checked": "2026-12-25T21:20:45+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9323,7 +9323,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:34+00:00",
+     "checked": "2026-12-25T21:20:50+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10077,7 +10077,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:38+00:00",
+     "checked": "2026-12-25T21:20:52+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10831,7 +10831,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:43+00:00",
+     "checked": "2026-12-25T21:20:56+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11585,7 +11585,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:47+00:00",
+     "checked": "2026-12-25T21:21:00+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12351,7 +12351,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-25T15:45:52+00:00",
+     "checked": "2026-12-25T21:21:02+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12513,7 +12513,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-25T15:45:55+00:00",
+     "checked": "2026-12-25T21:21:05+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -13272,8 +13272,8 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-25T15:46:21+00:00",
-     "error": null,
+     "checked": "2026-12-25T21:22:01+00:00",
+     "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
        "productGroupID": "8809713631284"
@@ -13315,21 +13315,7 @@
     "https://www.jdsports.co.nz/products/xt6-120733321",
     "https://www.jdsports.co.nz/products/xt6-120119224"
    ],
-   "deal": {
-    "label": "typical",
-    "price": 360.0,
-    "retailer": "JD Sports",
-    "shop": null,
-    "url": "https://www.jdsports.co.nz/products/xt6-120119224",
-    "typical": 360.0,
-    "pct_vs_typical": 0.0,
-    "was": null,
-    "was_verified": false,
-    "days": 66,
-    "reasons": [
-     "0% below its 90-day typical $360.00"
-    ]
-   }
+   "deal": null
   },
   "monitor-arm": {
    "offers": {
