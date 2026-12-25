@@ -38,10 +38,9 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 189,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 190,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
-  "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1,
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120119224": 1
+  "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1
  },
  "deals": {
   "dior-sauvage-edp-100ml": "typical",
@@ -54,7 +53,7 @@
   "dr-martens-adrian-tassel-loafer": "typical",
   "birkenstock-arizona": "typical",
   "birkenstock-boston": "typical",
-  "salomon-xt-6": null,
+  "salomon-xt-6": "typical",
   "monitor-arm": "typical",
   "orbitkey-desk-mat-slim": "typical",
   "belkin-boostcharge-pro-2-in-1": "typical",
@@ -150,7 +149,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-25T06:26:53+00:00",
+   "last_ok": "2026-12-25T15:45:22+00:00",
    "last_error": "No price found on page (http status 200). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-24T00:25:14+00:00"
   },
@@ -170,7 +169,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-25T06:26:56+00:00",
+   "last_ok": "2026-12-25T15:45:27+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -190,7 +189,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-25T06:27:21+00:00"
+   "last_ok": "2026-12-25T15:45:52+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -204,13 +203,13 @@
     0,
     1,
     0,
-    1,
     0,
-    0
+    0,
+    1
    ],
-   "last_ok": "2026-12-25T00:20:12+00:00",
+   "last_ok": "2026-12-25T15:46:21+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-25T06:28:15+00:00"
+   "last_error_at": "2026-12-25T15:45:55+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
