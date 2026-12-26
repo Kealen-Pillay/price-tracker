@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:01:16+00:00",
+ "updated": "2026-12-26T14:58:14+00:00",
  "stores": {
   "www.bargainchemist.co.nz": {
    "name": "Bargain Chemist",
@@ -15,7 +15,7 @@
    "status": "ok",
    "ok_rate": 1.0,
    "attempts": 12,
-   "last_ok": "2026-12-26T06:00:41+00:00",
+   "last_ok": "2026-12-26T14:56:19+00:00",
    "last_error": null,
    "last_error_at": null
   },
@@ -33,7 +33,7 @@
    "status": "ok",
    "ok_rate": 0.92,
    "attempts": 12,
-   "last_ok": "2026-12-26T05:57:20+00:00",
+   "last_ok": "2026-12-26T14:55:53+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-26T05:57:47+00:00"
   },
@@ -49,11 +49,11 @@
   "www.jdsports.co.nz": {
    "name": "JD Sports",
    "status": "degraded",
-   "ok_rate": 0.33,
+   "ok_rate": 0.25,
    "attempts": 12,
    "last_ok": "2026-12-26T06:01:14+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-26T06:00:46+00:00"
+   "last_error_at": "2026-12-26T14:57:19+00:00"
   },
   "www.lifepharmacy.co.nz": {
    "name": "Life Pharmacy",
@@ -87,7 +87,7 @@
    "status": "ok",
    "ok_rate": 1.0,
    "attempts": 12,
-   "last_ok": "2026-12-26T05:59:52+00:00",
+   "last_ok": "2026-12-26T14:55:57+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
