@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:11:38+00:00",
+ "updated": "2026-12-27T05:51:55+00:00",
  "items": {
   "dior-sauvage-edp-100ml": {
    "offers": {
@@ -3819,7 +3819,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-26T20:09:13+00:00",
+     "checked": "2026-12-27T05:49:31+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -4650,7 +4650,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-26T20:09:14+00:00",
+     "checked": "2026-12-27T05:49:35+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -5448,7 +5448,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-26T20:09:19+00:00",
+     "checked": "2026-12-27T05:49:36+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -6268,7 +6268,7 @@
      "was": 399.99,
      "in_stock": true,
      "method": "magento",
-     "checked": "2026-12-26T20:09:23+00:00",
+     "checked": "2026-12-27T05:49:40+00:00",
      "error": null,
      "sizes_in": [
       "UK 9",
@@ -7072,7 +7072,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:24+00:00",
+     "checked": "2026-12-27T05:49:41+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -7848,7 +7848,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:24+00:00",
+     "checked": "2026-12-27T05:49:42+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -8613,7 +8613,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:27+00:00",
+     "checked": "2026-12-27T05:49:44+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -9430,7 +9430,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:32+00:00",
+     "checked": "2026-12-27T05:49:47+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10194,7 +10194,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:35+00:00",
+     "checked": "2026-12-27T05:49:50+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -10959,7 +10959,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:40+00:00",
+     "checked": "2026-12-27T05:49:53+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -11724,7 +11724,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:43+00:00",
+     "checked": "2026-12-27T05:49:56+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12501,7 +12501,7 @@
      "was": null,
      "in_stock": true,
      "method": "shopify",
-     "checked": "2026-12-26T20:09:46+00:00",
+     "checked": "2026-12-27T05:50:01+00:00",
      "error": null,
      "identity": {
       "ids": {
@@ -12663,7 +12663,7 @@
      "was": 340.0,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-26T20:09:48+00:00",
+     "checked": "2026-12-27T05:50:05+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
@@ -13422,7 +13422,7 @@
      "was": null,
      "in_stock": true,
      "method": "json-ld",
-     "checked": "2026-12-26T20:10:44+00:00",
+     "checked": "2026-12-27T05:50:59+00:00",
      "error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
      "identity": {
       "ids": {
