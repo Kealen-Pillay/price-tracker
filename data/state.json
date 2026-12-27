@@ -1,5 +1,5 @@
 {
- "telegram_offset": 640168655,
+ "telegram_offset": 640168657,
  "alerts": {
   "dior-sauvage-edp-100ml|https://www.chemistwarehouse.co.nz/buy/93191/christian-dior-sauvage-eau-de-parfum-100ml": {},
   "dior-sauvage-edp-100ml|https://pricespy.co.nz/product.php?p=4682013": {},
@@ -150,7 +150,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-27T15:23:15+00:00",
+   "last_ok": "2026-12-27T20:41:27+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-26T05:57:47+00:00"
   },
@@ -170,7 +170,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-27T15:23:17+00:00",
+   "last_ok": "2026-12-27T20:41:31+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -190,7 +190,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-27T15:23:38+00:00"
+   "last_ok": "2026-12-27T20:41:49+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
@@ -292,19 +292,13 @@
  ],
  "last_removed": [
   {
-   "id": "monitor-arm",
-   "kind": "electronics",
-   "name": "Mbeat Activiva Heavy Duty Monitor Arm (curved screens)",
+   "id": "salomon-xt-6",
+   "kind": "shoes",
+   "brand": "Salomon",
+   "name": "Salomon XT-6 (white)",
    "urls": [
-    "https://www.jbhifi.co.nz/products/mbeat-activiva-heavy-duty-single-monitor-screen-gas-spring-monitor-arm-for-flat-panel-curved-screen-black-space-grey"
-   ]
-  },
-  {
-   "id": "orbitkey-desk-mat-slim",
-   "kind": "electronics",
-   "name": "Orbitkey Desk Mat Slim",
-   "urls": [
-    "https://www.orbitkey.com.au/products/desk-mat-slim"
+    "https://www.jdsports.co.nz/products/xt6-120733321",
+    "https://www.jdsports.co.nz/products/xt6-120119224"
    ]
   }
  ]
