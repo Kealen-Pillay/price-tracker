@@ -1,5 +1,5 @@
 {
- "telegram_offset": 640168654,
+ "telegram_offset": 640168655,
  "alerts": {
   "dior-sauvage-edp-100ml|https://www.chemistwarehouse.co.nz/buy/93191/christian-dior-sauvage-eau-de-parfum-100ml": {},
   "dior-sauvage-edp-100ml|https://pricespy.co.nz/product.php?p=4682013": {},
@@ -38,10 +38,10 @@
   "dr-martens-adrian-tassel-loafer|https://www.platypusshoes.co.nz/adrian-tassel-loafer-14573601-red.html": {}
  },
  "failures": {
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 195,
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120733321": 196,
   "belkin-boostcharge-pro-2-in-1|https://www.pbtech.co.nz/product/MPPBEL6142274/Belkin-BoostCharge-Pro-2-in-1-Magnetic-Wireless-Ch": 1,
   "msi-modern-md342cqp|https://www.pbtech.co.nz/product/MONMSI624342/MSI-Modern-MD342CQP-34-Ultrawide-Curved-USB-C-Busi": 1,
-  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120119224": 3
+  "salomon-xt-6|https://www.jdsports.co.nz/products/xt6-120119224": 4
  },
  "deals": {
   "dior-sauvage-edp-100ml": "typical",
@@ -139,7 +139,7 @@
    "attempts": [
     1,
     1,
-    0,
+    1,
     1,
     1,
     1,
@@ -150,7 +150,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-27T05:49:36+00:00",
+   "last_ok": "2026-12-27T15:23:15+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-26T05:57:47+00:00"
   },
@@ -170,7 +170,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-27T05:49:40+00:00",
+   "last_ok": "2026-12-27T15:23:17+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -190,17 +190,17 @@
     1,
     1
    ],
-   "last_ok": "2026-12-27T05:50:01+00:00"
+   "last_ok": "2026-12-27T15:23:38+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
    "attempts": [
     0,
+    0,
+    0,
     1,
     0,
     0,
-    0,
-    1,
     0,
     0,
     0,
@@ -210,7 +210,7 @@
    ],
    "last_ok": "2026-12-26T06:01:14+00:00",
    "last_error": "No price found on page (http status None). The site may block bots or need a price_selector in retailers.yaml",
-   "last_error_at": "2026-12-27T05:50:59+00:00"
+   "last_error_at": "2026-12-27T15:24:34+00:00"
   },
   "www.jbhifi.co.nz": {
    "name": "JB Hi-Fi",
@@ -288,9 +288,7 @@
   "dr-martens-adrian-tassel-loafer",
   "birkenstock-arizona",
   "birkenstock-boston",
-  "salomon-xt-6",
-  "monitor-arm",
-  "orbitkey-desk-mat-slim"
+  "salomon-xt-6"
  ],
  "last_removed": [
   {
