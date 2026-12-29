@@ -150,7 +150,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-28T19:04:49+00:00",
+   "last_ok": "2026-12-29T02:59:09+00:00",
    "last_error": "No price found on page (http status 503). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-12-26T05:57:47+00:00"
   },
@@ -170,7 +170,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-28T19:04:53+00:00",
+   "last_ok": "2026-12-29T02:59:12+00:00",
    "last_error": "No price found on page (http status 401). The site may block bots or need a price_selector in retailers.yaml",
    "last_error_at": "2026-10-15T13:29:03+00:00"
   },
@@ -190,7 +190,7 @@
     1,
     1
    ],
-   "last_ok": "2026-12-28T19:05:13+00:00"
+   "last_ok": "2026-12-29T02:59:33+00:00"
   },
   "www.jdsports.co.nz": {
    "name": "JD Sports",
